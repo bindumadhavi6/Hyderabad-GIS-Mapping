@@ -1,34 +1,39 @@
 # Hyderabad GIS Mapping Project
 
 ## Project Overview
-This project focuses on creating a GIS map of Hyderabad using QGIS.
+This project focuses on GIS data creation, building footprint digitization, and spatial data validation using QGIS.
+
+## Objectives
+- Digitize building footprints.
+- Create and manage GIS vector layers.
+- Calculate building areas.
+- Validate geometries.
+- Organize spatial data.
 
 ## Tools Used
 - QGIS
-- OpenStreetMap Data
-- Spatial Data Analysis
+- OpenStreetMap data
+- QuickOSM
 
-## Project Work
-- Collected geographic data.
-- Worked with road network data.
-- Created school location layers.
-- Digitized building footprints.
-- Created and verified building polygons.
-- Calculated building areas using the area_sqm field.
-- Validated geometry to ensure data quality.
+## Work Completed
+- Created building polygon features.
+- Digitized 10 building footprints.
+- Created an `area_sqm` attribute field.
+- Performed geometry validation.
+- Achieved 0 invalid geometries in the final validation.
 
 ## Skills Demonstrated
-- GIS Data Management
-- Digitization
+- GIS Mapping
+- Vector Digitization
 - Attribute Table Management
-- Geometry Validation
-- Spatial Analysis
+- Spatial Data Validation
+- Area Calculation
 
-## Project Location
-Hyderabad, Telangana, India.
-![Hyderabad GIS Map](hyderabad-gis-map.png)
+## Project Output
+The final map PDF is available in this repository.
 
-## Author
-Bindu Madhavi
+## Learning Outcome
+Developed practical experience in QGIS and GIS mapping workflows.
+
 
 
