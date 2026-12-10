@@ -35,5 +35,7 @@ The final map PDF is available in this repository.
 ## Learning Outcome
 Developed practical experience in QGIS and GIS mapping workflows.
 
+[Hyderabad GIS Map](hyderabad-gis-map.png.)
+
 
 
