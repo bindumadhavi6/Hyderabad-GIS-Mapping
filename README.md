@@ -26,6 +26,7 @@ This project focuses on creating a GIS map of Hyderabad using QGIS.
 
 ## Project Location
 Hyderabad, Telangana, India.
+![Hyderabad GIS Map](hyderabad-gis-map.png)
 
 ## Author
 Bindu Madhavi
