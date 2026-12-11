@@ -28,11 +28,16 @@ This project focuses on GIS mapping and spatial data analysis of Hyderabad, Tela
 ## Project Output
 The project includes building footprint data, spatial analysis, and a final Hyderabad GIS map.
 
+## Map Preview
+
+![Hyderabad GIS Map](hyderabad-gis-map.png)
+
 ## Author
 Bindu Madhavi
 
 Aspiring GIS Mapping Associate | QGIS | Spatial Data Analysis
-[Hyderabad GIS Map](hyderabad-gis-map.png)
+
+
 
 
 
