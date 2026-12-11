@@ -32,6 +32,7 @@ The project includes building footprint data, spatial analysis, and a final Hyde
 Bindu Madhavi
 
 Aspiring GIS Mapping Associate | QGIS | Spatial Data Analysis
+[Hyderabad GIS Map](hyderabad-gis-map.png)
 
 
 
